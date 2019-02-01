@@ -9,7 +9,7 @@ You can currently replace:
 You do not need all three.
 e.g.: you can replace just the background.
 
-Themes are kept inside instances, so copy your theme to all instances you want it to appear in.# ## ### ### ## # 
+Themes are kept inside instances, so copy your theme to all instances you want it to appear in.
 
 ## Modpackers
 Put your theme in `.minecraft/theme` inside the zip file.
