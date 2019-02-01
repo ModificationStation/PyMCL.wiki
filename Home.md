@@ -2,4 +2,4 @@
 
 - [Theming](Theming)
 - [Modpacking](Modpacking)
-- [Installing Mods](Installing Mods)
+- [Installing Mods](Installing%20Mods)
