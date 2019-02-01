@@ -27,3 +27,8 @@ Final structure of the .zip should be:
 - - mods
 - - options.txt
 - - modpack.json
+
+The user can use the "Install modpack" button to install your modpack!
+Upload your modpack to mediafire and create a pull request or issue with the information of your modpack.
+Required: Modpack name, modpack version and mediafire link/id.
+(`http://mediafire.com/file/___<thisstuffhere>___/modpack.zip/file`)
