@@ -6,11 +6,11 @@ Paste this inside and edit to liking:
 
 ```json
 {
-    "version": 1.0, // MUST BE A FLOAT
+    "version": 1.0,
     "modpackname": "Lowmango's Modpack"
 }
 ```
-Version doesnt matter so long as its numeric. Gonna be used for automatic modpack updates in the future.
+Version doesnt matter so long as it's a FLOAT. Gonna be used for automatic modpack updates in the future.
 
 The modpack name is going to be in a folder named the same as it, so make sure it complies to standard folder naming. (ascii, no fancy/special characters)
 
