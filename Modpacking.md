@@ -32,5 +32,5 @@ Final structure of the .zip should be:
 
 The user can use the "Install modpack" button to install your modpack!
 Upload your modpack to github (or equivalent) and create a pull request or issue with the information of your modpack.
-Required: Modpack name, modpack version and github raw (or equivalent) link/id.
+Required: Modpack name, modpack version and github raw (or equivalent) link.
 (`https://github.com/<username>/<repo>/raw/master/<modpack>.zip`)
