@@ -1,4 +1,4 @@
-Making a modpack:
+## Making a modpack:
 
 Make a modpack.json file in your instance folder.
 
