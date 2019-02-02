@@ -21,6 +21,7 @@ Done!
 
 Final structure of the .zip should be:
 ##### modpack.zip
+- readme.txt
 - .minecraft
 - - bin
 - - resources
