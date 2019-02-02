@@ -17,6 +17,7 @@ The modpack name is going to be in a folder named the same as it, so make sure i
 Compress your `.minecraft` folder into a ZIP file. It ___CANNOT___ be a .rar, .7z or anything else.
 
 Rename your .minecraft.zip to something else e.g.: `my fantastic modpack.zip`.
+
 Done!
 
 Final structure of the .zip should be:
@@ -30,6 +31,6 @@ Final structure of the .zip should be:
 - - modpack.json
 
 The user can use the "Install modpack" button to install your modpack!
-Upload your modpack to mediafire and create a pull request or issue with the information of your modpack.
-Required: Modpack name, modpack version and mediafire link/id.
-(`http://mediafire.com/file/___<thisstuffhere>___/modpack.zip/file`)
+Upload your modpack to github (or equivalent) and create a pull request or issue with the information of your modpack.
+Required: Modpack name, modpack version and github raw (or equivalent) link/id.
+(`https://github.com/<username>/<repo>/raw/master/<modpack>.zip`)
