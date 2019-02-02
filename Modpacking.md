@@ -25,8 +25,9 @@ Final structure of the .zip should be:
 - readme.txt
 - .minecraft
 - - bin
-- - resources
 - - mods
+- - resources
+- - theme
 - - options.txt
 - - modpack.json
 
