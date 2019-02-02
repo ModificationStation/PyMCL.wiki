@@ -6,7 +6,7 @@ Paste this inside and edit to liking:
 
 ```json
 {
-    "version": 1.0,
+    "version": 1.0, // MUST BE A FLOAT
     "modpackname": "Lowmango's Modpack"
 }
 ```
