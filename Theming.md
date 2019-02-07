@@ -12,7 +12,7 @@ e.g.: you can replace just the background.
 Themes are kept inside instances, so copy your theme to all instances you want it to appear in.
 
 ## Modpackers
-Put your theme in `.minecraft/theme` inside the zip file.
+Put your theme in a folder named `theme` inside the zip file.
 
 You can currently replace:
 - `background.png` (the dirt)
