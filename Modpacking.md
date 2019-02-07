@@ -23,11 +23,14 @@ Done!
 Final structure of the .zip should be:
 ##### modpack.zip
 - readme.txt
+- theme
+- - background.png
+- - logo.png
+- - favicon.ico
 - .minecraft
 - - bin
 - - mods
 - - resources
-- - theme
 - - options.txt
 - - modpack.json
 
